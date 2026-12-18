@@ -53,7 +53,7 @@ Connects a **live camera feed** with a **vision-enabled LLM** to enable real-tim
   - *“What dish can I make with these ingredients?”*  
 - Supports **Ollama Python Client** and **REST API fallback**.  
 
-📌 **Use Case**: Useful in real-time analysis, object detection, cooking assistance, and AI-based perception tasks.  
+ **Use Case**: Useful in real-time analysis, object detection, cooking assistance, and AI-based perception tasks.  
 
 ---
 
